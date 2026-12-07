@@ -1,9 +1,9 @@
 {
- "total": 231,
+ "total": 232,
  "by_level": {
   "L3": 11,
   "L2": 33,
-  "L1": 18,
+  "L1": 19,
   "L0": 169
  },
  "by_category": {
@@ -15,7 +15,7 @@
   "research": 24,
   "media": 19,
   "commerce": 42,
-  "travel": 18,
+  "travel": 19,
   "health": 13,
   "device": 2,
   "auto": 18

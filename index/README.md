@@ -1,6 +1,6 @@
 # コネクタ一覧（自動生成）
 
-生成日: 2026-12-07 ／ 総件数: **231**
+生成日: 2026-12-07 ／ 総件数: **232**
 
 ## 検証レベル集計
 
@@ -8,7 +8,7 @@
 |---|---:|---|
 | L3 | 11 | 実測バッジ（強）: 業務ワークフローで実働確認済み |
 | L2 | 33 | 実測バッジ: 操作レベルで確認済み |
-| L1 | 18 | 接続状態の表示のみ確認 |
+| L1 | 19 | 接続状態の表示のみ確認 |
 | L0 | 169 | 紹介のみ（実測なし） |
 
 ## メール・メッセージ（16件）
@@ -231,11 +231,12 @@
 | [Walmart](../connectors/walmart.md) | L0 | — | oauth | — |
 | [Xero](../connectors/xero.md) | L0 | — | oauth | — |
 
-## 旅行・場所（18件）
+## 旅行・場所（19件）
 
 | サービス | レベル | 最終確認日 | 認証 | 鮮度 |
 |---|---|---|---|---|
 | [Agoda](../connectors/agoda.md) | L0 | — | other | — |
+| [ALL Accor](../connectors/accor.md) | L1 | 2026-12-07 | none |  fresh  |
 | [Careem](../connectors/careem.md) | L0 | — | oauth | — |
 | [Duffel](../connectors/duffel.md) | L0 | — | other | — |
 | [easyJet](../connectors/easyjet.md) | L0 | — | other | — |
