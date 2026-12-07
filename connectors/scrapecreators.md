@@ -5,11 +5,11 @@ category: research
 access_route: [custom-api]
 status: partially-verified
 verification_level: L2
-last_verified: 2026-12-06
+last_verified: 2026-12-07
 next_review_due: 2027-01-05
 auth_type: api-key
 connection_state: connected
-tested_operations: []
+tested_operations: [read]
 source_docs: [https://docs.scrapecreators.com/openapi.json]
 ---
 
@@ -32,15 +32,16 @@ source_docs: [https://docs.scrapecreators.com/openapi.json]
 
 ## 接続状態
 
-接続済みの表示と利用実績を確認（2026-12-06時点）。
+接続済み。2026-12-07 にクレジット残量の取得を実測し、200 応答で残量100クレジットが返った。
 
 ## 実働確認日
 
-2026-12-06（接続状態の確認時点）。
+2026-12-07（クレジット残量の取得）。
 
 ## できること（実測済み）
 
-接続済みの表示と利用実績は確認しているが、操作単位の実測記録は未整備である。そのため、ここでは個別操作を実測済みとして列挙しない。機能の紹介は「用途・向いている作業」の節にまとめている。
+- クレジット残量の確認：残量取得エンドポイントで 200 応答と残量100クレジットが返ることを確認（2026-12-07）。
+- （公式にはあるが未検証）各プラットフォームのプロフィール・投稿・コメント等の取得エンドポイントは、残量確認以外は未検証。
 
 ## できなかったこと・制限
 
@@ -52,9 +53,10 @@ source_docs: [https://docs.scrapecreators.com/openapi.json]
 
 ## 運用メモ
 
-操作単位の実測記録が未整備のため、運用上の注意は今後の検証で追記する。
+多くのエンドポイントは1リクエストごとにクレジットを消費するため、実行前に残量を確認する（2026-12-07 時点で残量100）。
 
 ## 出典と変更履歴
 
 - 出典: https://docs.scrapecreators.com/openapi.json
 - 2026-12-06: 初版作成（紹介ページ）
+- 2026-12-07: クレジット残量の取得を実測し、実測済み操作と実働確認日を更新

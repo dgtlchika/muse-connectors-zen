@@ -5,7 +5,7 @@ category: research
 access_route: custom-api
 status: verified
 verification_level: L2
-last_verified: 2026-12-06
+last_verified: 2026-12-07
 next_review_due: 2027-01-05
 auth_type: api-key
 connection_state: connected
@@ -36,7 +36,7 @@ source_docs: []
 
 ## 実働確認日
 
-2026-11-18（検索で3件の結果取得を確認）。
+2026-11-18（検索で3件の結果取得を確認）。2026-12-07 にも同じ検索で3件の結果（タイトルと URL）が返ることを再確認した。
 
 ## できること（実測済み）
 
@@ -59,3 +59,4 @@ source_docs: []
 
 - 出典:（公開URLの記載なし）
 - 2026-12-06: 初版作成（紹介ページ）
+- 2026-12-07: 検索を再実測し、結果3件の取得と実働確認日を更新

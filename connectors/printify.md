@@ -4,11 +4,11 @@ slug: printify
 category: commerce
 access_route: [built-in]
 status: partially-verified
-verification_level: L2
-last_verified: 2026-12-06
+verification_level: L1
+last_verified: 2026-12-07
 next_review_due: 2027-01-05
 auth_type: api-key
-connection_state: connected
+connection_state: unavailable
 tested_operations: []
 source_docs: [https://printify.com/app/account/api]
 ---
@@ -31,18 +31,19 @@ source_docs: [https://printify.com/app/account/api]
 
 ## 接続状態
 
-接続済みの表示と利用実績を確認（2026-12-06時点）。
+接続済みの表示は出るが、保存済みトークンが API に受け付けられない状態（2026-12-07 実測）。ショップ一覧の取得が 401（Unauthenticated）で失敗した。トークンの再設定が完了するまで利用できない。
 
 ## 実働確認日
 
-2026-12-06（接続状態の確認時点）。
+2026-12-07（ショップ一覧の取得を試行し、401 を確認）。
 
 ## できること（実測済み）
 
-接続済みの表示と利用実績は確認しているが、操作単位の実測記録は未整備である。そのため、ここでは個別操作を実測済みとして列挙しない。機能の紹介は「用途・向いている作業」の節にまとめている。
+個別操作は未検証（読み取りが認証エラーで完了しなかったため）。機能の紹介は「用途・向いている作業」の節にまとめている。
 
 ## できなかったこと・制限
 
+- 2026-12-07、ショップ一覧の取得を試行したが 401（Unauthenticated）で失敗した。トークンの再設定後に再確認が必要。
 - 商品の作成・公開・削除や注文の作成は、費用や公開状態に影響しうるため事前確認が前提とされている
 
 ## ハマりどころ
@@ -57,3 +58,4 @@ source_docs: [https://printify.com/app/account/api]
 
 - 出典: https://printify.com/app/account/api
 - 2026-12-06: 初版作成（紹介ページ）
+- 2026-12-07: 読み取りを試行し 401（トークン無効）を確認。検証レベルを L1 へ是正し、接続状態を再設定待ちとして更新

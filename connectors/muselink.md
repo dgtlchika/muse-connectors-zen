@@ -5,7 +5,7 @@ category: auto
 access_route: custom-api
 status: verified
 verification_level: L2
-last_verified: 2026-12-06
+last_verified: 2026-12-07
 next_review_due: 2027-01-05
 auth_type: api-key
 connection_state: connected
@@ -41,7 +41,7 @@ source_docs: []
 
 ## 実働確認日
 
-2026-12-02（識別情報・許可ルート・ディレクトリ一覧の確認）。
+2026-12-02（識別情報・許可ルート・ディレクトリ一覧の確認）。2026-12-07 に許可ルート一覧の取得を再実測し、対象ルートが読み取り・検索・書き込み可、コマンド実行は不可であることを再確認した（HTTP 200）。
 
 ## できること（実測済み）
 
@@ -70,3 +70,4 @@ source_docs: []
 
 - 出典:（公開URLの記載なし）
 - 2026-12-06: 初版作成（紹介ページ）
+- 2026-12-07: 許可ルート一覧の取得を再実測し、実働確認日を更新

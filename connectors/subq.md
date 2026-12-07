@@ -5,7 +5,7 @@ category: research
 access_route: custom-api
 status: verified
 verification_level: L2
-last_verified: 2026-12-06
+last_verified: 2026-12-07
 next_review_due: 2027-01-05
 auth_type: api-key
 connection_state: connected
@@ -38,7 +38,7 @@ source_docs: []
 
 ## 実働確認日
 
-2026-12-04（Savant 生成・約11.7万トークンでの針探しプローブ・速度実測）。
+2026-12-04（Savant 生成・約11.7万トークンでの針探しプローブ・速度実測）。2026-12-07 に Savant の短い生成を再実測し、HTTP 200 で応答本文と usage（入力・出力トークン数）が返ることを再確認した。
 
 ## できること（実測済み）
 
@@ -66,3 +66,4 @@ source_docs: []
 
 - 出典:（公開URLの記載なし）
 - 2026-12-06: 初版作成（紹介ページ）
+- 2026-12-07: Savant の生成を再実測し、実働確認日を更新

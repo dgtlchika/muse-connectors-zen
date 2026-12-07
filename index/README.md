@@ -7,8 +7,8 @@
 | レベル | 件数 | 意味 |
 |---|---:|---|
 | L3 | 11 | 実測バッジ（強）: 業務ワークフローで実働確認済み |
-| L2 | 36 | 実測バッジ: 操作レベルで確認済み |
-| L1 | 15 | 接続状態の表示のみ確認 |
+| L2 | 33 | 実測バッジ: 操作レベルで確認済み |
+| L1 | 18 | 接続状態の表示のみ確認 |
 | L0 | 169 | 紹介のみ（実測なし） |
 
 ## メール・メッセージ（16件）
@@ -65,7 +65,7 @@
 | [Deglaze](../connectors/deglaze.md) | L0 | — | oauth | — |
 | [Dropbox](../connectors/dropbox.md) | L0 | — | oauth | — |
 | [Evernote](../connectors/evernote.md) | L0 | — | oauth | — |
-| [Gamma](../connectors/gamma.md) | L2 | 2026-12-06 | oauth |  fresh  |
+| [Gamma](../connectors/gamma.md) | L2 | 2026-12-07 | oauth |  fresh  |
 | [Google Docs](../connectors/google-docs.md) | L2 | 2026-12-07 | oauth |  fresh  |
 | [Google Drive](../connectors/google-drive.md) | L2 | 2026-12-07 | oauth |  fresh  |
 | [Google Forms](../connectors/google-forms.md) | L2 | 2026-12-06 | oauth |  fresh  |
@@ -89,14 +89,14 @@
 
 | サービス | レベル | 最終確認日 | 認証 | 鮮度 |
 |---|---|---|---|---|
-| [Anthropic](../connectors/anthropic.md) | L2 | 2026-12-06 | api-key |  fresh  |
+| [Anthropic](../connectors/anthropic.md) | L2 | 2026-12-07 | api-key |  fresh  |
 | [Cloudflare](../connectors/cloudflare.md) | L3 | 2026-12-06 | api-key |  fresh  |
 | [DNS Doctor](../connectors/dns-doctor.md) | L0 | — | oauth | — |
 | [Gemini API](../connectors/gemini-api.md) | L1 | 2026-12-07 | api-key |  fresh  |
 | [GitHub](../connectors/github.md) | L3 | 2026-12-06 | oauth |  fresh  |
 | [Groq（接続済み・稼働中）](../connectors/groq.md) | L3 | 2026-12-06 | api-key |  fresh  |
 | [Linear](../connectors/linear.md) | L0 | — | oauth | — |
-| [Lovable](../connectors/lovable.md) | L2 | 2026-12-06 | oauth |  fresh  |
+| [Lovable](../connectors/lovable.md) | L2 | 2026-12-07 | oauth |  fresh  |
 | [Manufact](../connectors/manufact.md) | L0 | — | oauth | — |
 | [OpenRouter](../connectors/openrouter.md) | L3 | 2026-12-06 | api-key |  fresh  |
 | [PlayDrop](../connectors/playdrop.md) | L0 | — | oauth | — |
@@ -114,7 +114,7 @@
 | [Beehiiv](../connectors/beehiiv.md) | L0 | — | oauth | — |
 | [BulkPublish](../connectors/bulkpublish.md) | L0 | — | oauth | — |
 | [Circle](../connectors/circle.md) | L0 | — | oauth | — |
-| [Dub](../connectors/dub.md) | L2 | 2026-12-06 | api-key |  fresh  |
+| [Dub](../connectors/dub.md) | L2 | 2026-12-07 | api-key |  fresh  |
 | [Facebook](../connectors/facebook.md) | L3 | 2026-12-06 | oauth |  fresh  |
 | [Hootsuite](../connectors/hootsuite.md) | L0 | — | oauth | — |
 | [Inkspired](../connectors/inkspired.md) | L0 | — | oauth | — |
@@ -139,23 +139,23 @@
 | [Aura Historia](../connectors/aura-historia.md) | L0 | — | oauth | — |
 | [Clutch](../connectors/clutch.md) | L0 | — | oauth | — |
 | [Crunchbase](../connectors/crunchbase.md) | L0 | — | oauth | — |
-| [Exa](../connectors/exa.md) | L2 | 2026-12-06 | api-key |  fresh  |
+| [Exa](../connectors/exa.md) | L2 | 2026-12-07 | api-key |  fresh  |
 | [Financial Datasets](../connectors/financial-datasets.md) | L0 | — | oauth | — |
 | [Find a Pro](../connectors/find-a-pro.md) | L0 | — | oauth | — |
-| [Firecrawl](../connectors/firecrawl.md) | L2 | 2026-12-06 | api-key |  fresh  |
+| [Firecrawl](../connectors/firecrawl.md) | L2 | 2026-12-07 | api-key |  fresh  |
 | [GetMattered](../connectors/getmattered.md) | L0 | — | oauth | — |
 | [GroundQuote](../connectors/groundquote.md) | L0 | — | oauth | — |
 | [Instaport](../connectors/instaport.md) | L0 | — | oauth | — |
 | [Local Falcon](../connectors/local-falcon.md) | L0 | — | oauth | — |
-| [Parallel](../connectors/parallel.md) | L2 | 2026-12-06 | none |  fresh  |
+| [Parallel](../connectors/parallel.md) | L2 | 2026-12-07 | none |  fresh  |
 | [Rankify](../connectors/rankify.md) | L0 | — | oauth | — |
-| [ScrapeCreators](../connectors/scrapecreators.md) | L2 | 2026-12-06 | api-key |  fresh  |
+| [ScrapeCreators](../connectors/scrapecreators.md) | L2 | 2026-12-07 | api-key |  fresh  |
 | [SentiSense](../connectors/sentisense.md) | L0 | — | oauth | — |
 | [Siftivo](../connectors/siftivo.md) | L0 | — | oauth | — |
-| [SubQ](../connectors/subq.md) | L2 | 2026-12-06 | api-key |  fresh  |
-| [Tavily](../connectors/tavily.md) | L2 | 2026-12-06 | api-key |  fresh  |
+| [SubQ](../connectors/subq.md) | L2 | 2026-12-07 | api-key |  fresh  |
+| [Tavily](../connectors/tavily.md) | L2 | 2026-12-07 | api-key |  fresh  |
 | [The Prompting Company](../connectors/the-prompting-company.md) | L0 | — | oauth | — |
-| [vidIQ](../connectors/vidiq-mcp.md) | L2 | 2026-12-06 | oauth |  fresh  |
+| [vidIQ](../connectors/vidiq-mcp.md) | L2 | 2026-12-07 | oauth |  fresh  |
 | [Vurbalize](../connectors/vurbalize.md) | L0 | — | oauth | — |
 | [Wendy](../connectors/wendy.md) | L0 | — | oauth | — |
 | [X Thread](../connectors/x-thread.md) | L3 | 2026-12-06 | none |  fresh  |
@@ -168,7 +168,7 @@
 | [AI Manga Studio](../connectors/ai-manga-studio.md) | L0 | — | oauth | — |
 | [Apple Music](../connectors/apple-music.md) | L0 | — | other | — |
 | [Canva](../connectors/canva.md) | L2 | 2026-12-07 | oauth |  fresh  |
-| [Descript](../connectors/descript.md) | L2 | 2026-12-06 | oauth |  fresh  |
+| [Descript](../connectors/descript.md) | L1 | 2026-12-07 | oauth |  fresh  |
 | [Dream Render](../connectors/dreamrender.md) | L0 | — | oauth | — |
 | [ElevenLabs](../connectors/elevenlabs.md) | L0 | — | oauth | — |
 | [Figma](../connectors/figma.md) | L2 | 2026-12-07 | oauth |  fresh  |
@@ -177,10 +177,10 @@
 | [InkMotion](../connectors/inkmotion.md) | L0 | — | oauth | — |
 | [Jellypod](../connectors/jellypod.md) | L0 | — | oauth | — |
 | [Krea](../connectors/krea.md) | L2 | 2026-12-06 | oauth |  fresh  |
-| [Luma](../connectors/luma.md) | L2 | 2026-12-06 | oauth |  fresh  |
+| [Luma](../connectors/luma.md) | L2 | 2026-12-07 | oauth |  fresh  |
 | [MeltFlex](../connectors/meltflex.md) | L0 | — | oauth | — |
-| [OpusClip](../connectors/opusclip.md) | L2 | 2026-12-06 | oauth |  fresh  |
-| [Runway](../connectors/runway-mcp.md) | L2 | 2026-12-06 | oauth |  fresh  |
+| [OpusClip](../connectors/opusclip.md) | L1 | 2026-12-07 | oauth |  fresh  |
+| [Runway](../connectors/runway-mcp.md) | L2 | 2026-12-07 | oauth |  fresh  |
 | [Spotify](../connectors/spotify.md) | L1 | 2026-12-07 | oauth |  fresh  |
 | [Tella](../connectors/tella.md) | L0 | — | oauth | — |
 
@@ -215,7 +215,7 @@
 | [Piki](../connectors/piki.md) | L0 | — | oauth | — |
 | [Plaid](../connectors/plaid.md) | L0 | — | other | — |
 | [Pool](../connectors/pool.md) | L0 | — | oauth | — |
-| [Printify](../connectors/printify.md) | L2 | 2026-12-06 | api-key |  fresh  |
+| [Printify](../connectors/printify.md) | L1 | 2026-12-07 | api-key |  fresh  |
 | [QuickBooks](../connectors/quickbooks.md) | L0 | — | oauth | — |
 | [Rappi](../connectors/rappi-mcp.md) | L0 | — | oauth | — |
 | [Shelvio](../connectors/shelvio.md) | L0 | — | oauth | — |
@@ -295,7 +295,7 @@
 | [HighLevel](../connectors/ghl.md) | L0 | — | oauth | — |
 | [HubSpot](../connectors/hubspot.md) | L0 | — | oauth | — |
 | [IFTTT](../connectors/ifttt.md) | L0 | — | oauth | — |
-| [MuseLink](../connectors/muselink.md) | L2 | 2026-12-06 | api-key |  fresh  |
+| [MuseLink](../connectors/muselink.md) | L2 | 2026-12-07 | api-key |  fresh  |
 | [Pantryfy](../connectors/pantryfy.md) | L0 | — | oauth | — |
 | [Personal Agent Protocol](../connectors/poppy.md) | L0 | — | browser-session | — |
 | [Spreeflo](../connectors/spreeflo.md) | L0 | — | oauth | — |
