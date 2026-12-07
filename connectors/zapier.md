@@ -5,11 +5,11 @@ category: auto
 access_route: built-in
 status: partially-verified
 verification_level: L2
-last_verified: 2026-12-06
+last_verified: 2026-12-07
 next_review_due: 2027-01-05
 auth_type: oauth
 connection_state: connected
-tested_operations: []
+tested_operations: [read]
 source_docs: []
 ---
 
@@ -36,11 +36,12 @@ source_docs: []
 
 ## 実働確認日
 
-2026-12-06（接続状態と利用実績の確認日）。
+2026-12-07（ワークフロー一覧の取得を実測）
 
 ## できること（実測済み）
 
-操作単位の実測記録は未整備のため、個別操作ごとの実測済み一覧はまだ示せない。機能の紹介は「用途・向いている作業」の節にまとめている。
+- ワークフロー一覧の取得（list_workflows）：正常に応答し、現在のワークフロー件数（0件）が返ることを確認（2026-12-07）。
+- アプリ操作の実行系など、その他の個別操作は未検証。機能の紹介は「用途・向いている作業」の節にまとめている。
 
 ## できなかったこと・制限
 
@@ -58,3 +59,4 @@ source_docs: []
 
 - 出典:コネクタ文書内に公開URLの記載なし（サービス公式サイト等は未掲載）
 - 2026-12-06: 初版作成（紹介ページ）
+- 2026-12-07: 読み取り実測（ワークフロー一覧の取得）を行い、実測済み操作と実働確認日を更新

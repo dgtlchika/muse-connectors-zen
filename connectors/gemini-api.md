@@ -5,7 +5,7 @@ category: dev
 access_route: custom-api
 status: known-issue
 verification_level: L1
-last_verified: 2026-12-06
+last_verified: 2026-12-07
 next_review_due: 2027-01-05
 auth_type: api-key
 connection_state: unavailable
@@ -46,6 +46,7 @@ Google AI Studio の無料枠を想定した Gemini API へ、登録済み API �
 - 2026-11-25: 登録手続きで「接続できませんでした。APIキーを確認してください」という検証エラーが返り、登録が成立しなかった。旧キーを作り直す過程でも、当時のコンソール発行キーの形式が想定と異なり、登録に使えなかった。
 - 2026-12-03: クラウドVM側のワーカーから使おうとしたところ、資格情報がサンドボックスに提供されずサロゲート取得が 403 で全件失敗し、そのワーカーは停止された（失敗したジョブはキューへ戻され欠損なし）。
 - 上記のため、Gemini の実働レーンはこのコネクタではなく、ローカルPC上の CLI 経由に寄せられている。
+- 2026-12-07 再確認: ヘルパー経由の呼び出しは、資格情報のサロゲート取得で HTTP 403（資格情報が実行環境に提供されない）となり失敗。known-issue は解消していない。
 
 ## ハマりどころ
 
@@ -60,3 +61,4 @@ Google AI Studio の無料枠を想定した Gemini API へ、登録済み API �
 
 - 出典:（公開URLの記載なし）
 - 2026-12-06: 初版作成（紹介ページ）
+- 2026-12-07: 再確認を行い、同一の 403 で失敗すること（known-issue 継続）を確認

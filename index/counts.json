@@ -2,8 +2,8 @@
  "total": 231,
  "by_level": {
   "L3": 11,
-  "L2": 37,
-  "L1": 14,
+  "L2": 36,
+  "L1": 15,
   "L0": 169
  },
  "by_category": {
@@ -20,5 +20,5 @@
   "device": 2,
   "auto": 18
  },
- "generated_at": "2026-12-06"
+ "generated_at": "2026-12-07"
 }

@@ -5,11 +5,11 @@ category: media
 access_route: built-in
 status: partially-verified
 verification_level: L2
-last_verified: 2026-12-06
+last_verified: 2026-12-07
 next_review_due: 2027-01-05
 auth_type: oauth
 connection_state: connected
-tested_operations: []
+tested_operations: [search]
 source_docs: []
 ---
 
@@ -37,11 +37,12 @@ source_docs: []
 
 ## 実働確認日
 
-2026-11-20（接続確認）。個別ツールの実行確認は未検証。
+2026-12-07（デザイン検索を実測。接続確認は2026-11-20）
 
 ## できること（実測済み）
 
-- 接続状態の確認まで。デザイン作成・読み取り等の個別操作の実測記録はなく、未検証。
+- デザインの検索・一覧（search-designs）：所有・共有デザインの実データ（タイトル、デザインID、ページ数、作成・更新日時）が返ることを確認（2026-12-07）。
+- デザイン作成・編集・書き出し等の個別操作は未検証。
 
 ## できなかったこと・制限
 
@@ -61,3 +62,4 @@ source_docs: []
 
 - 出典:（公開URLの記載なし）
 - 2026-12-06: 初版作成（紹介ページ）
+- 2026-12-07: 読み取り実測（デザイン検索）を行い、実測済み操作と実働確認日を更新

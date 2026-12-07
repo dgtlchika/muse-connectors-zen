@@ -4,11 +4,11 @@ slug: stripe
 category: commerce
 access_route: [built-in]
 status: partially-verified
-verification_level: L2
-last_verified: 2026-12-06
+verification_level: L1
+last_verified: 2026-12-07
 next_review_due: 2027-01-05
 auth_type: oauth
-connection_state: connected
+connection_state: unavailable
 tested_operations: []
 source_docs: []
 ---
@@ -32,19 +32,19 @@ source_docs: []
 
 ## 接続状態
 
-接続済みの表示と利用実績を確認（2026-12-06時点）。
+再認可が必要な状態（2026-12-07 実測）。トークンの更新が「reauthorization_required」で失敗し、状態確認すらできない。本人が接続リンクから再認可するまで利用できない。
 
 ## 実働確認日
 
-2026-12-06（接続状態と利用実績の確認日）
+2026-12-07（状態確認を試行し、再認可が必要なことを確認）
 
 ## できること（実測済み）
 
-操作単位の記録が未整備であるため、個別操作ごとの実測一覧はまだ整っていない。機能の紹介は「用途・向いている作業」の節にまとめている。
+個別操作は未検証（状態確認自体が再認可待ちで失敗したため）。機能の紹介は「用途・向いている作業」の節にまとめている。
 
 ## できなかったこと・制限
 
-操作単位の記録が未整備なため、個別操作の失敗事例は未確認である。
+- 2026-12-07、状態確認とツール一覧の取得を試行したが、いずれも再認可要求（reauthorization_required）で失敗した。再認可の完了後に再確認が必要。
 
 ## ハマりどころ
 
@@ -58,3 +58,4 @@ source_docs: []
 
 - 出典: コネクタ文書内に公開URLの記載なし
 - 2026-12-06: 初版作成（紹介ページ）
+- 2026-12-07: 状態確認を試行し再認可が必要なことを確認。検証レベルを L1 へ是正し、接続状態を再認可待ちとして更新

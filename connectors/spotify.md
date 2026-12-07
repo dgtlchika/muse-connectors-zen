@@ -5,10 +5,10 @@ category: media
 access_route: [built-in]
 status: partially-verified
 verification_level: L1
-last_verified: 2026-12-06
+last_verified: 2026-12-07
 next_review_due: 2027-01-05
 auth_type: oauth
-connection_state: connected
+connection_state: not-connected
 tested_operations: []
 source_docs: []
 ---
@@ -32,11 +32,11 @@ source_docs: []
 
 ## 接続状態
 
-接続状態の表示のみ確認。個別操作は未検証（2026-12-06時点）。
+2026-12-07 に状態確認したところ、未接続（not_connected）だった。従来の「接続済み」前提は崩れており、利用には接続リンクからの再接続が必要。個別操作は未検証。
 
 ## 実働確認日
 
-2026-12-06（接続状態の表示を確認）
+2026-12-07（状態確認を行い、未接続であることを確認）
 
 ## できること（実測済み）
 
@@ -58,3 +58,4 @@ source_docs: []
 
 - 出典: コネクタ文書内に公開URLの記載なし
 - 2026-12-06: 初版作成（紹介ページ）
+- 2026-12-07: 状態を再確認し、未接続であることを確認して接続状態の表記を是正

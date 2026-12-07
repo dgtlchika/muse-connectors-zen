@@ -1,14 +1,14 @@
 # コネクタ一覧（自動生成）
 
-生成日: 2026-12-06 ／ 総件数: **231**
+生成日: 2026-12-07 ／ 総件数: **231**
 
 ## 検証レベル集計
 
 | レベル | 件数 | 意味 |
 |---|---:|---|
 | L3 | 11 | 実測バッジ（強）: 業務ワークフローで実働確認済み |
-| L2 | 37 | 実測バッジ: 操作レベルで確認済み |
-| L1 | 14 | 接続状態の表示のみ確認 |
+| L2 | 36 | 実測バッジ: 操作レベルで確認済み |
+| L1 | 15 | 接続状態の表示のみ確認 |
 | L0 | 169 | 紹介のみ（実測なし） |
 
 ## メール・メッセージ（16件）
@@ -43,7 +43,7 @@
 | [Calendly](../connectors/calendly.md) | L0 | — | oauth | — |
 | [findtime.io](../connectors/findtime-io.md) | L0 | — | oauth | — |
 | [Google Calendar](../connectors/google-calendar.md) | L3 | 2026-12-06 | oauth |  fresh  |
-| [Google Tasks](../connectors/google-tasks.md) | L2 | 2026-12-06 | oauth |  fresh  |
+| [Google Tasks](../connectors/google-tasks.md) | L2 | 2026-12-07 | oauth |  fresh  |
 | [Intellist](../connectors/intellist.md) | L0 | — | oauth | — |
 | [Kukini](../connectors/kukini.md) | L0 | — | oauth | — |
 | [Luau](../connectors/luau.md) | L0 | — | oauth | — |
@@ -66,12 +66,12 @@
 | [Dropbox](../connectors/dropbox.md) | L0 | — | oauth | — |
 | [Evernote](../connectors/evernote.md) | L0 | — | oauth | — |
 | [Gamma](../connectors/gamma.md) | L2 | 2026-12-06 | oauth |  fresh  |
-| [Google Docs](../connectors/google-docs.md) | L2 | 2026-12-06 | oauth |  fresh  |
-| [Google Drive](../connectors/google-drive.md) | L2 | 2026-12-06 | oauth |  fresh  |
+| [Google Docs](../connectors/google-docs.md) | L2 | 2026-12-07 | oauth |  fresh  |
+| [Google Drive](../connectors/google-drive.md) | L2 | 2026-12-07 | oauth |  fresh  |
 | [Google Forms](../connectors/google-forms.md) | L2 | 2026-12-06 | oauth |  fresh  |
-| [Google Sheets](../connectors/google-sheets.md) | L2 | 2026-12-06 | oauth |  fresh  |
-| [Google Slides](../connectors/google-slides.md) | L2 | 2026-12-06 | oauth |  fresh  |
-| [Granola](../connectors/granola.md) | L2 | 2026-12-06 | oauth |  fresh  |
+| [Google Sheets](../connectors/google-sheets.md) | L2 | 2026-12-07 | oauth |  fresh  |
+| [Google Slides](../connectors/google-slides.md) | L2 | 2026-12-07 | oauth |  fresh  |
+| [Granola](../connectors/granola.md) | L1 | 2026-12-07 | oauth |  fresh  |
 | [Ilu Rennik](../connectors/ilu-rennik.md) | L0 | — | oauth | — |
 | [Notion](../connectors/notion.md) | L0 | — | oauth | — |
 | [Otter](../connectors/otter.md) | L0 | — | oauth | — |
@@ -92,7 +92,7 @@
 | [Anthropic](../connectors/anthropic.md) | L2 | 2026-12-06 | api-key |  fresh  |
 | [Cloudflare](../connectors/cloudflare.md) | L3 | 2026-12-06 | api-key |  fresh  |
 | [DNS Doctor](../connectors/dns-doctor.md) | L0 | — | oauth | — |
-| [Gemini API](../connectors/gemini-api.md) | L1 | 2026-12-06 | api-key |  fresh  |
+| [Gemini API](../connectors/gemini-api.md) | L1 | 2026-12-07 | api-key |  fresh  |
 | [GitHub](../connectors/github.md) | L3 | 2026-12-06 | oauth |  fresh  |
 | [Groq（接続済み・稼働中）](../connectors/groq.md) | L3 | 2026-12-06 | api-key |  fresh  |
 | [Linear](../connectors/linear.md) | L0 | — | oauth | — |
@@ -103,7 +103,7 @@
 | [Replit](../connectors/replit.md) | L0 | — | oauth | — |
 | [Security Capture the Flag](../connectors/security-ctf.md) | L0 | — | other | — |
 | [Tailscale](../connectors/tailscale.md) | L1 | 2026-12-06 | other |  fresh  |
-| [Vercel](../connectors/vercel.md) | L2 | 2026-12-06 | oauth |  fresh  |
+| [Vercel](../connectors/vercel.md) | L2 | 2026-12-07 | oauth |  fresh  |
 | [Warp](../connectors/warp.md) | L0 | — | oauth | — |
 | [Wix](../connectors/wix.md) | L0 | — | oauth | — |
 
@@ -167,12 +167,12 @@
 | [Adobe](../connectors/adobe.md) | L0 | — | oauth | — |
 | [AI Manga Studio](../connectors/ai-manga-studio.md) | L0 | — | oauth | — |
 | [Apple Music](../connectors/apple-music.md) | L0 | — | other | — |
-| [Canva](../connectors/canva.md) | L2 | 2026-12-06 | oauth |  fresh  |
+| [Canva](../connectors/canva.md) | L2 | 2026-12-07 | oauth |  fresh  |
 | [Descript](../connectors/descript.md) | L2 | 2026-12-06 | oauth |  fresh  |
 | [Dream Render](../connectors/dreamrender.md) | L0 | — | oauth | — |
 | [ElevenLabs](../connectors/elevenlabs.md) | L0 | — | oauth | — |
-| [Figma](../connectors/figma.md) | L2 | 2026-12-06 | oauth |  fresh  |
-| [Fish Audio](../connectors/fish-audio.md) | L1 | 2026-12-06 | api-key |  fresh  |
+| [Figma](../connectors/figma.md) | L2 | 2026-12-07 | oauth |  fresh  |
+| [Fish Audio](../connectors/fish-audio.md) | L2 | 2026-12-07 | api-key |  fresh  |
 | [FLUX by Black Forest Labs](../connectors/flux.md) | L0 | — | oauth | — |
 | [InkMotion](../connectors/inkmotion.md) | L0 | — | oauth | — |
 | [Jellypod](../connectors/jellypod.md) | L0 | — | oauth | — |
@@ -181,7 +181,7 @@
 | [MeltFlex](../connectors/meltflex.md) | L0 | — | oauth | — |
 | [OpusClip](../connectors/opusclip.md) | L2 | 2026-12-06 | oauth |  fresh  |
 | [Runway](../connectors/runway-mcp.md) | L2 | 2026-12-06 | oauth |  fresh  |
-| [Spotify](../connectors/spotify.md) | L1 | 2026-12-06 | oauth |  fresh  |
+| [Spotify](../connectors/spotify.md) | L1 | 2026-12-07 | oauth |  fresh  |
 | [Tella](../connectors/tella.md) | L0 | — | oauth | — |
 
 ## EC・決済（42件）
@@ -221,9 +221,9 @@
 | [Shelvio](../connectors/shelvio.md) | L0 | — | oauth | — |
 | [Shop Pay](../connectors/shop-pay.md) | L1 | 2026-12-06 | other |  fresh  |
 | [ShopBack](../connectors/shopback-mcp.md) | L0 | — | oauth | — |
-| [Shopify](../connectors/shopify.md) | L2 | 2026-12-06 | oauth |  fresh  |
+| [Shopify](../connectors/shopify.md) | L2 | 2026-12-07 | oauth |  fresh  |
 | [ShopsBuilder](../connectors/shopsbuilder.md) | L0 | — | oauth | — |
-| [Stripe](../connectors/stripe.md) | L2 | 2026-12-06 | oauth |  fresh  |
+| [Stripe](../connectors/stripe.md) | L1 | 2026-12-07 | oauth |  fresh  |
 | [Sweetgreen](../connectors/sweetgreen.md) | L0 | — | oauth | — |
 | [TestBunny](../connectors/testbunny.md) | L0 | — | oauth | — |
 | [Ticketmaster](../connectors/ticketmaster.md) | L1 | 2026-12-06 | other |  fresh  |
@@ -300,4 +300,4 @@
 | [Personal Agent Protocol](../connectors/poppy.md) | L0 | — | browser-session | — |
 | [Spreeflo](../connectors/spreeflo.md) | L0 | — | oauth | — |
 | [Super AI](../connectors/super-ai.md) | L0 | — | oauth | — |
-| [Zapier](../connectors/zapier.md) | L2 | 2026-12-06 | oauth |  fresh  |
+| [Zapier](../connectors/zapier.md) | L2 | 2026-12-07 | oauth |  fresh  |
